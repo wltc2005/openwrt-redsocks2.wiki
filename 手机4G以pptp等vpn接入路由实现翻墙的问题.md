@@ -1,0 +1,2 @@
+以vpn接入路由后，可以正常上网却不能走redsocks2翻墙是因为原有init.d的文件中，iptables写在了postrouting_lan_rule里。
+解决办法：将zone_lan_prerouting替换为prerouting_rule即可，一共有两处。
